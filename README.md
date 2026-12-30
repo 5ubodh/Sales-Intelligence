@@ -1,8 +1,18 @@
 # Sales Intelligence & Customer Conversion Analytics
 
+
+An end-to-end sales analytics project using Python, SQL, Excel and Power BI.
+
+## Dashboard Preview
+
+![Sales Intelligence Dashboard](screenshot/dashboard_overview.png)
+
 An end-to-end sales analytics project focused on analyzing sales performance, customer conversion, revenue generation, and sales representative effectiveness.
 
 ## Dashboard Preview
+<p align="center">
+  <img src="screenshot/dashboard_overview.png" width="100%" alt="Sales Intelligence Dashboard">
+</p>
 
 [Sales Dashboard](screenshot/dashboard_overview.png)
 
