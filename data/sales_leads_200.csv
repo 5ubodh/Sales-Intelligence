@@ -1,0 +1,201 @@
+Lead_ID,Customer_ID,Lead_Date,Province,City,Channel,Lead_Source,Product,Sales_Rep,Pitch_Delivered,Follow_Up_Count,Expected_Deal_Value_NPR,Sales_Status,Rejection_Reason,Actual_Revenue_NPR,Lead_Cost_NPR,Close_Date
+LD0001,C0001,2025-03-15,Lumbini,Butwal,Online,Instagram,Standard,Rep 6,No,0,38500,Lost,Poor follow-up,0,492,2025-03-31
+LD0002,C0002,2025-10-28,Bagmati,Chitwan,Offline,Referral,Standard,Rep 6,Yes,3,35000,Open,,0,1299,
+LD0003,C0003,2025-12-21,Gandaki,Pokhara,Offline,Event,Basic,Rep 1,No,2,13500,Lost,No immediate need,0,1895,2026-01-14
+LD0004,C0004,2025-05-30,Bagmati,Kathmandu,Offline,Event,Premium,Rep 2,Yes,2,77000,Lost,Price too high,0,1846,2025-06-20
+LD0005,C0005,2025-09-13,Gandaki,Pokhara,Online,Facebook,Premium,Rep 5,Yes,4,70000,Lost,Price too high,0,659,2025-10-08
+LD0006,C0006,2025-10-12,Bagmati,Kathmandu,Online,Google Ads,Standard,Rep 1,No,1,31500,Lost,No immediate need,0,1153,2025-10-28
+LD0007,C0007,2025-07-26,Bagmati,Kathmandu,Offline,Walk-in,Standard,Rep 2,No,1,38500,Lost,No immediate need,0,2548,2025-08-15
+LD0008,C0008,2025-12-29,Bagmati,Kathmandu,Online,Google Ads,Standard,Rep 2,Yes,5,31500,Won,,28350,1676,2026-01-24
+LD0009,C0009,2025-05-30,Gandaki,Pokhara,Online,Website,Standard,Rep 5,No,1,38500,Lost,Price too high,0,435,2025-06-03
+LD0010,C0010,2025-02-25,Bagmati,Chitwan,Online,Website,Standard,Rep 4,No,1,38500,Lost,Competitor chosen,0,1325,2025-03-11
+LD0011,C0011,2025-05-14,Bagmati,Chitwan,Online,Instagram,Premium,Rep 2,No,2,63000,Lost,Other,0,1468,2025-05-22
+LD0012,C0012,2025-11-26,Bagmati,Chitwan,Online,Website,Basic,Rep 4,Yes,4,15000,Won,,15000,1168,2025-12-03
+LD0013,C0013,2025-06-07,Koshi,Biratnagar,Offline,Walk-in,Standard,Rep 5,Yes,1,35000,Open,,0,2085,
+LD0014,C0014,2025-02-22,Bagmati,Kathmandu,Online,Instagram,Basic,Rep 6,Yes,1,15000,Won,,13500,1687,2025-03-12
+LD0015,C0015,2025-12-16,Bagmati,Chitwan,Online,Website,Basic,Rep 5,Yes,3,13500,Won,,12150,1029,2026-01-09
+LD0016,C0016,2025-04-08,Koshi,Biratnagar,Online,Instagram,Standard,Rep 3,Yes,3,38500,Open,,0,1081,
+LD0017,C0017,2025-02-09,Koshi,Biratnagar,Online,Google Ads,Standard,Rep 5,No,0,31500,Lost,Budget unavailable,0,1708,2025-02-18
+LD0018,C0018,2025-02-21,Bagmati,Kathmandu,Offline,Event,Basic,Rep 4,Yes,3,13500,Lost,Competitor chosen,0,2896,2025-02-28
+LD0019,C0019,2025-03-02,Gandaki,Pokhara,Online,Instagram,Premium,Rep 6,Yes,2,63000,Lost,Budget unavailable,0,1568,2025-03-16
+LD0020,C0020,2025-05-03,Koshi,Biratnagar,Online,Instagram,Standard,Rep 2,Yes,4,31500,Won,,31500,869,2025-05-26
+LD0021,C0021,2025-11-22,Koshi,Biratnagar,Online,Facebook,Premium,Rep 6,Yes,1,63000,Lost,Price too high,0,765,2025-12-01
+LD0022,C0022,2025-01-06,Koshi,Biratnagar,Online,Google Ads,Basic,Rep 5,Yes,2,16500,Lost,No immediate need,0,1691,2025-01-10
+LD0023,C0023,2025-01-31,Gandaki,Pokhara,Online,Google Ads,Standard,Rep 3,Yes,4,38500,Won,,38500,421,2025-02-18
+LD0024,C0024,2025-07-10,Bagmati,Chitwan,Online,Website,Premium,Rep 4,No,0,70000,Open,,0,1195,
+LD0025,C0025,2025-01-03,Gandaki,Pokhara,Online,Website,Standard,Rep 4,No,2,31500,Lost,Poor follow-up,0,1001,2025-01-16
+LD0026,C0026,2025-10-18,Bagmati,Kathmandu,Online,Google Ads,Premium,Rep 3,Yes,2,63000,Lost,No immediate need,0,734,2025-11-03
+LD0027,C0027,2025-04-11,Bagmati,Chitwan,Online,Facebook,Premium,Rep 5,Yes,3,70000,Won,,70000,1561,2025-05-11
+LD0028,C0028,2025-03-12,Bagmati,Kathmandu,Online,Instagram,Basic,Rep 1,Yes,5,15000,Won,,15000,1197,2025-04-09
+LD0029,C0029,2025-09-16,Bagmati,Chitwan,Online,Instagram,Basic,Rep 5,Yes,1,13500,Won,,12825,1073,2025-09-29
+LD0030,C0030,2025-10-17,Bagmati,Chitwan,Online,Google Ads,Premium,Rep 2,Yes,5,70000,Won,,63000,642,2025-11-13
+LD0031,C0031,2025-12-04,Gandaki,Pokhara,Online,Instagram,Basic,Rep 6,Yes,3,13500,Open,,0,906,
+LD0032,C0032,2025-04-28,Bagmati,Kathmandu,Offline,Event,Premium,Rep 5,No,2,77000,Lost,Budget unavailable,0,1096,2025-05-21
+LD0033,C0033,2025-05-21,Gandaki,Pokhara,Offline,Field Visit,Standard,Rep 1,Yes,2,38500,Won,,36575,1851,2025-05-29
+LD0034,C0034,2025-04-30,Bagmati,Kathmandu,Online,Instagram,Basic,Rep 5,Yes,1,16500,Won,,16500,1723,2025-05-21
+LD0035,C0035,2025-11-06,Bagmati,Chitwan,Online,Google Ads,Standard,Rep 2,No,0,38500,Lost,Budget unavailable,0,408,2025-12-01
+LD0036,C0036,2025-12-02,Lumbini,Butwal,Online,Website,Premium,Rep 5,No,0,77000,Open,,0,1232,
+LD0037,C0037,2025-03-03,Bagmati,Kathmandu,Offline,Field Visit,Premium,Rep 5,Yes,5,63000,Lost,Product mismatch,0,1357,2025-03-06
+LD0038,C0038,2025-07-26,Bagmati,Kathmandu,Online,Website,Basic,Rep 5,No,1,13500,Lost,Poor follow-up,0,1680,2025-08-09
+LD0039,C0039,2025-10-14,Bagmati,Chitwan,Online,Facebook,Basic,Rep 5,Yes,1,16500,Lost,Poor follow-up,0,1306,2025-10-21
+LD0040,C0040,2025-05-13,Koshi,Biratnagar,Offline,Referral,Basic,Rep 4,Yes,2,16500,Won,,14850,2859,2025-05-18
+LD0041,C0041,2025-12-08,Bagmati,Chitwan,Offline,Referral,Standard,Rep 5,No,1,38500,Lost,Other,0,810,2025-12-23
+LD0042,C0042,2025-02-14,Koshi,Biratnagar,Online,Instagram,Standard,Rep 5,No,0,38500,Lost,Price too high,0,981,2025-02-17
+LD0043,C0043,2025-04-21,Bagmati,Chitwan,Online,Google Ads,Standard,Rep 3,No,2,31500,Open,,0,1471,
+LD0044,C0044,2025-02-08,Koshi,Biratnagar,Online,Google Ads,Premium,Rep 6,No,0,63000,Lost,Price too high,0,1321,2025-02-28
+LD0045,C0045,2025-10-23,Bagmati,Kathmandu,Online,Instagram,Standard,Rep 1,No,0,31500,Lost,Price too high,0,308,2025-10-24
+LD0046,C0046,2025-11-07,Gandaki,Pokhara,Offline,Walk-in,Basic,Rep 6,Yes,4,13500,Lost,Budget unavailable,0,2603,2025-12-02
+LD0047,C0047,2025-07-17,Bagmati,Kathmandu,Online,Facebook,Standard,Rep 1,No,2,31500,Lost,Price too high,0,1401,2025-08-11
+LD0048,C0048,2025-08-12,Bagmati,Chitwan,Offline,Walk-in,Premium,Rep 3,Yes,1,77000,Won,,69300,2745,2025-08-31
+LD0049,C0049,2025-12-24,Bagmati,Kathmandu,Online,Website,Basic,Rep 6,Yes,3,15000,Lost,Price too high,0,672,2026-01-17
+LD0050,C0050,2025-06-11,Bagmati,Chitwan,Online,Website,Standard,Rep 6,Yes,5,38500,Lost,No immediate need,0,478,2025-06-15
+LD0051,C0051,2025-08-12,Bagmati,Chitwan,Online,Facebook,Standard,Rep 4,No,2,38500,Lost,Price too high,0,1723,2025-08-25
+LD0052,C0052,2025-02-23,Bagmati,Chitwan,Online,Instagram,Standard,Rep 4,No,0,35000,Lost,Budget unavailable,0,1271,2025-03-12
+LD0053,C0053,2025-06-07,Bagmati,Chitwan,Offline,Field Visit,Standard,Rep 6,Yes,3,31500,Lost,Product mismatch,0,1082,2025-06-18
+LD0054,C0054,2025-07-09,Gandaki,Pokhara,Online,Instagram,Basic,Rep 6,Yes,5,16500,Won,,14850,1602,2025-07-11
+LD0055,C0055,2025-09-24,Bagmati,Kathmandu,Online,Website,Basic,Rep 5,No,0,15000,Open,,0,955,
+LD0056,C0056,2025-09-01,Koshi,Biratnagar,Online,Website,Standard,Rep 5,Yes,1,31500,Lost,Poor follow-up,0,766,2025-09-14
+LD0057,C0057,2025-01-04,Lumbini,Butwal,Online,Website,Standard,Rep 3,Yes,4,35000,Won,,35000,548,2025-01-20
+LD0058,C0058,2025-12-28,Koshi,Biratnagar,Online,Google Ads,Premium,Rep 6,Yes,3,77000,Open,,0,972,
+LD0059,C0059,2025-03-08,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 3,No,2,13500,Lost,Competitor chosen,0,591,2025-03-10
+LD0060,C0060,2025-11-03,Gandaki,Pokhara,Online,Facebook,Basic,Rep 4,No,2,13500,Lost,Budget unavailable,0,1444,2025-11-27
+LD0061,C0061,2025-11-05,Bagmati,Chitwan,Online,Facebook,Basic,Rep 4,Yes,3,16500,Lost,Product mismatch,0,757,2025-11-29
+LD0062,C0062,2025-07-08,Koshi,Biratnagar,Online,Website,Standard,Rep 2,Yes,1,35000,Lost,Price too high,0,808,2025-07-09
+LD0063,C0063,2025-04-23,Bagmati,Kathmandu,Offline,Walk-in,Standard,Rep 4,Yes,3,35000,Won,,31500,2346,2025-04-24
+LD0064,C0064,2025-10-05,Koshi,Biratnagar,Offline,Field Visit,Standard,Rep 6,No,1,38500,Lost,Poor follow-up,0,1813,2025-10-27
+LD0065,C0065,2025-12-17,Bagmati,Kathmandu,Offline,Event,Standard,Rep 6,No,1,35000,Lost,Competitor chosen,0,2414,2026-01-11
+LD0066,C0066,2025-10-11,Bagmati,Chitwan,Online,Website,Basic,Rep 5,Yes,5,15000,Lost,Competitor chosen,0,411,2025-11-10
+LD0067,C0067,2025-06-12,Bagmati,Kathmandu,Online,Website,Premium,Rep 1,Yes,5,77000,Won,,69300,853,2025-07-11
+LD0068,C0068,2025-09-28,Gandaki,Pokhara,Offline,Field Visit,Premium,Rep 2,No,2,77000,Open,,0,2797,
+LD0069,C0069,2025-04-06,Gandaki,Pokhara,Offline,Referral,Standard,Rep 3,Yes,4,31500,Lost,Budget unavailable,0,1322,2025-04-14
+LD0070,C0070,2025-08-04,Bagmati,Chitwan,Offline,Event,Basic,Rep 3,Yes,1,16500,Lost,Price too high,0,2285,2025-08-13
+LD0071,C0071,2025-10-10,Lumbini,Butwal,Offline,Field Visit,Basic,Rep 1,Yes,3,16500,Lost,Budget unavailable,0,2109,2025-11-02
+LD0072,C0072,2025-05-14,Koshi,Biratnagar,Online,Instagram,Basic,Rep 6,Yes,2,13500,Won,,12150,979,2025-05-21
+LD0073,C0073,2025-10-02,Bagmati,Chitwan,Online,Website,Premium,Rep 6,Yes,5,77000,Lost,Competitor chosen,0,1636,2025-10-11
+LD0074,C0074,2025-01-10,Gandaki,Pokhara,Offline,Walk-in,Standard,Rep 6,Yes,2,35000,Won,,31500,1563,2025-01-16
+LD0075,C0075,2025-08-20,Bagmati,Chitwan,Online,Instagram,Standard,Rep 2,Yes,3,38500,Lost,Poor follow-up,0,1653,2025-09-10
+LD0076,C0076,2025-08-27,Bagmati,Kathmandu,Online,Google Ads,Basic,Rep 6,No,2,15000,Lost,Price too high,0,1707,2025-09-12
+LD0077,C0077,2025-12-26,Bagmati,Kathmandu,Online,Facebook,Basic,Rep 1,Yes,3,13500,Won,,12150,1577,2025-12-28
+LD0078,C0078,2025-12-23,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 1,Yes,2,16500,Open,,0,734,
+LD0079,C0079,2025-01-11,Koshi,Biratnagar,Online,Facebook,Standard,Rep 4,Yes,2,35000,Lost,Competitor chosen,0,783,2025-01-18
+LD0080,C0080,2025-05-01,Bagmati,Chitwan,Offline,Walk-in,Basic,Rep 1,No,1,16500,Lost,Budget unavailable,0,1220,2025-05-03
+LD0081,C0081,2025-12-07,Bagmati,Kathmandu,Online,Facebook,Basic,Rep 2,Yes,1,16500,Won,,15675,1013,2025-12-29
+LD0082,C0082,2025-04-13,Gandaki,Pokhara,Online,Website,Basic,Rep 2,No,2,16500,Lost,Poor follow-up,0,1583,2025-05-13
+LD0083,C0083,2025-12-26,Koshi,Biratnagar,Online,Instagram,Standard,Rep 2,Yes,4,38500,Lost,No immediate need,0,744,2026-01-20
+LD0084,C0084,2025-09-26,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 5,Yes,2,13500,Won,,13500,1567,2025-10-16
+LD0085,C0085,2025-03-28,Lumbini,Butwal,Online,Facebook,Standard,Rep 2,Yes,1,38500,Lost,No immediate need,0,1787,2025-04-01
+LD0086,C0086,2025-02-16,Bagmati,Kathmandu,Offline,Walk-in,Standard,Rep 2,No,0,35000,Lost,Budget unavailable,0,1201,2025-03-15
+LD0087,C0087,2025-12-23,Bagmati,Kathmandu,Online,Facebook,Standard,Rep 4,Yes,5,31500,Lost,Product mismatch,0,680,2026-01-18
+LD0088,C0088,2025-09-22,Gandaki,Pokhara,Online,Website,Standard,Rep 4,No,0,35000,Lost,Competitor chosen,0,1686,2025-10-15
+LD0089,C0089,2025-12-09,Bagmati,Kathmandu,Offline,Referral,Standard,Rep 3,No,0,35000,Lost,Budget unavailable,0,1128,2025-12-24
+LD0090,C0090,2025-11-30,Bagmati,Kathmandu,Online,Google Ads,Premium,Rep 4,Yes,2,77000,Lost,Competitor chosen,0,919,2025-12-15
+LD0091,C0091,2025-06-12,Lumbini,Butwal,Offline,Field Visit,Standard,Rep 1,No,0,38500,Lost,Poor follow-up,0,1019,2025-06-28
+LD0092,C0092,2025-05-18,Lumbini,Butwal,Online,Facebook,Premium,Rep 4,No,2,77000,Lost,Price too high,0,822,2025-06-14
+LD0093,C0093,2025-07-04,Gandaki,Pokhara,Online,Facebook,Premium,Rep 2,Yes,3,70000,Lost,Price too high,0,544,2025-07-14
+LD0094,C0094,2025-02-06,Bagmati,Chitwan,Offline,Field Visit,Basic,Rep 2,No,1,13500,Lost,Price too high,0,2946,2025-03-05
+LD0095,C0095,2025-01-04,Gandaki,Pokhara,Online,Instagram,Basic,Rep 2,No,1,13500,Lost,No immediate need,0,466,2025-01-31
+LD0096,C0096,2025-11-26,Bagmati,Chitwan,Offline,Referral,Premium,Rep 1,No,1,77000,Lost,Price too high,0,1702,2025-12-26
+LD0097,C0097,2025-09-29,Bagmati,Chitwan,Online,Instagram,Premium,Rep 1,Yes,4,63000,Won,,56700,981,2025-10-02
+LD0098,C0098,2025-11-06,Koshi,Biratnagar,Online,Website,Basic,Rep 3,Yes,2,16500,Lost,Price too high,0,1712,2025-11-25
+LD0099,C0099,2025-11-05,Koshi,Biratnagar,Online,Facebook,Basic,Rep 6,Yes,4,13500,Lost,Budget unavailable,0,501,2025-11-18
+LD0100,C0100,2025-05-02,Koshi,Biratnagar,Online,Website,Basic,Rep 2,Yes,2,15000,Lost,Poor follow-up,0,1076,2025-05-12
+LD0101,C0101,2025-02-18,Gandaki,Pokhara,Online,Instagram,Standard,Rep 4,Yes,1,35000,Lost,Price too high,0,858,2025-03-19
+LD0102,C0102,2025-02-27,Bagmati,Kathmandu,Online,Google Ads,Basic,Rep 4,Yes,5,13500,Lost,Competitor chosen,0,1097,2025-03-15
+LD0103,C0103,2025-06-21,Koshi,Biratnagar,Offline,Walk-in,Standard,Rep 6,Yes,5,35000,Open,,0,2825,
+LD0104,C0104,2025-10-17,Lumbini,Butwal,Offline,Referral,Standard,Rep 6,Yes,2,35000,Lost,Price too high,0,2015,2025-11-14
+LD0105,C0105,2025-06-08,Bagmati,Chitwan,Online,Instagram,Basic,Rep 3,No,0,15000,Lost,Product mismatch,0,778,2025-06-28
+LD0106,C0106,2025-06-22,Bagmati,Chitwan,Offline,Field Visit,Standard,Rep 6,No,1,31500,Lost,Budget unavailable,0,2969,2025-07-03
+LD0107,C0107,2025-04-12,Bagmati,Kathmandu,Online,Instagram,Standard,Rep 5,Yes,5,38500,Lost,Product mismatch,0,849,2025-05-04
+LD0108,C0108,2025-07-05,Bagmati,Chitwan,Online,Website,Standard,Rep 3,No,0,35000,Lost,Competitor chosen,0,1344,2025-07-18
+LD0109,C0109,2025-02-17,Bagmati,Chitwan,Online,Google Ads,Standard,Rep 2,No,1,31500,Open,,0,1631,
+LD0110,C0110,2025-11-30,Bagmati,Kathmandu,Offline,Event,Basic,Rep 2,Yes,4,16500,Won,,14850,1417,2025-12-23
+LD0111,C0111,2025-07-19,Gandaki,Pokhara,Offline,Field Visit,Standard,Rep 1,No,2,31500,Lost,Competitor chosen,0,2176,2025-07-29
+LD0112,C0112,2025-01-09,Koshi,Biratnagar,Online,Instagram,Standard,Rep 6,Yes,4,35000,Lost,Product mismatch,0,1570,2025-02-05
+LD0113,C0113,2025-10-24,Bagmati,Chitwan,Online,Website,Standard,Rep 1,Yes,2,35000,Lost,Poor follow-up,0,1767,2025-11-22
+LD0114,C0114,2025-06-16,Lumbini,Butwal,Offline,Field Visit,Standard,Rep 3,Yes,4,35000,Won,,31500,1367,2025-07-06
+LD0115,C0115,2025-11-11,Bagmati,Chitwan,Online,Website,Premium,Rep 1,Yes,2,63000,Lost,Poor follow-up,0,651,2025-11-12
+LD0116,C0116,2025-04-15,Lumbini,Butwal,Online,Facebook,Premium,Rep 4,Yes,1,70000,Lost,Product mismatch,0,1771,2025-04-24
+LD0117,C0117,2025-11-19,Bagmati,Kathmandu,Offline,Walk-in,Basic,Rep 4,Yes,3,15000,Lost,No immediate need,0,1914,2025-11-23
+LD0118,C0118,2025-01-09,Gandaki,Pokhara,Offline,Event,Premium,Rep 6,Yes,5,70000,Won,,70000,1060,2025-01-30
+LD0119,C0119,2025-05-15,Bagmati,Chitwan,Online,Facebook,Basic,Rep 3,Yes,4,15000,Lost,Poor follow-up,0,924,2025-06-13
+LD0120,C0120,2025-11-22,Lumbini,Butwal,Offline,Referral,Standard,Rep 2,Yes,3,31500,Won,,28350,1137,2025-12-19
+LD0121,C0121,2025-06-09,Bagmati,Kathmandu,Online,Website,Basic,Rep 2,No,0,13500,Lost,Poor follow-up,0,813,2025-06-11
+LD0122,C0122,2025-06-15,Bagmati,Kathmandu,Offline,Referral,Standard,Rep 2,Yes,5,38500,Won,,38500,2092,2025-07-02
+LD0123,C0123,2025-04-23,Lumbini,Butwal,Online,Website,Standard,Rep 3,Yes,2,38500,Lost,Price too high,0,428,2025-05-16
+LD0124,C0124,2025-12-28,Bagmati,Kathmandu,Offline,Walk-in,Basic,Rep 2,Yes,5,16500,Won,,16500,1664,2026-01-17
+LD0125,C0125,2025-03-22,Koshi,Biratnagar,Offline,Event,Basic,Rep 5,Yes,5,15000,Lost,No immediate need,0,1644,2025-03-31
+LD0126,C0126,2025-05-16,Lumbini,Butwal,Online,Website,Standard,Rep 1,Yes,3,31500,Lost,Poor follow-up,0,1141,2025-05-27
+LD0127,C0127,2025-07-25,Bagmati,Chitwan,Online,Instagram,Basic,Rep 1,No,2,15000,Open,,0,399,
+LD0128,C0128,2025-11-21,Koshi,Biratnagar,Offline,Walk-in,Basic,Rep 3,Yes,5,16500,Open,,0,1847,
+LD0129,C0129,2025-03-20,Gandaki,Pokhara,Online,Facebook,Standard,Rep 6,Yes,3,31500,Lost,Price too high,0,1277,2025-03-27
+LD0130,C0130,2025-05-05,Bagmati,Chitwan,Online,Facebook,Basic,Rep 5,No,0,13500,Lost,Product mismatch,0,1694,2025-05-06
+LD0131,C0131,2025-02-14,Bagmati,Kathmandu,Online,Facebook,Standard,Rep 6,No,2,35000,Lost,No immediate need,0,514,2025-03-09
+LD0132,C0132,2025-02-01,Bagmati,Kathmandu,Online,Facebook,Premium,Rep 4,No,1,63000,Lost,Other,0,1047,2025-02-11
+LD0133,C0133,2025-08-02,Koshi,Biratnagar,Online,Instagram,Basic,Rep 5,Yes,4,16500,Open,,0,781,
+LD0134,C0134,2025-06-07,Gandaki,Pokhara,Online,Google Ads,Standard,Rep 2,No,1,35000,Lost,Competitor chosen,0,1459,2025-07-05
+LD0135,C0135,2025-05-08,Bagmati,Chitwan,Online,Instagram,Standard,Rep 4,Yes,3,35000,Lost,Price too high,0,549,2025-05-18
+LD0136,C0136,2025-10-03,Bagmati,Chitwan,Online,Website,Standard,Rep 1,Yes,3,38500,Lost,Budget unavailable,0,1788,2025-10-28
+LD0137,C0137,2025-12-24,Koshi,Biratnagar,Online,Facebook,Standard,Rep 1,Yes,1,38500,Lost,Price too high,0,1415,2026-01-04
+LD0138,C0138,2025-10-15,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 1,Yes,5,15000,Lost,Competitor chosen,0,1308,2025-11-11
+LD0139,C0139,2025-01-28,Lumbini,Butwal,Online,Facebook,Premium,Rep 4,No,2,70000,Lost,No immediate need,0,1617,2025-02-26
+LD0140,C0140,2025-07-26,Bagmati,Kathmandu,Offline,Referral,Standard,Rep 3,No,2,31500,Lost,Competitor chosen,0,1081,2025-08-14
+LD0141,C0141,2025-09-15,Bagmati,Kathmandu,Offline,Walk-in,Basic,Rep 4,No,0,16500,Open,,0,2868,
+LD0142,C0142,2025-02-11,Bagmati,Chitwan,Offline,Field Visit,Standard,Rep 4,Yes,2,31500,Won,,29925,2914,2025-03-01
+LD0143,C0143,2025-03-09,Bagmati,Kathmandu,Online,Website,Basic,Rep 2,No,0,13500,Lost,Poor follow-up,0,1761,2025-03-22
+LD0144,C0144,2025-06-06,Gandaki,Pokhara,Offline,Walk-in,Standard,Rep 1,Yes,2,35000,Lost,Product mismatch,0,2253,2025-06-08
+LD0145,C0145,2025-04-24,Lumbini,Butwal,Online,Website,Basic,Rep 1,No,2,16500,Open,,0,724,
+LD0146,C0146,2025-11-15,Lumbini,Butwal,Online,Website,Premium,Rep 6,Yes,3,70000,Open,,0,558,
+LD0147,C0147,2025-03-14,Bagmati,Chitwan,Online,Website,Premium,Rep 4,No,0,63000,Lost,Poor follow-up,0,1763,2025-03-18
+LD0148,C0148,2025-07-19,Koshi,Biratnagar,Online,Google Ads,Standard,Rep 3,Yes,5,31500,Lost,No immediate need,0,984,2025-08-15
+LD0149,C0149,2025-09-22,Bagmati,Chitwan,Online,Facebook,Basic,Rep 1,No,0,15000,Lost,Product mismatch,0,1218,2025-10-18
+LD0150,C0150,2025-03-21,Bagmati,Kathmandu,Online,Facebook,Premium,Rep 1,Yes,4,77000,Lost,Price too high,0,833,2025-04-19
+LD0151,C0151,2025-04-06,Bagmati,Kathmandu,Online,Facebook,Premium,Rep 4,No,1,70000,Lost,Poor follow-up,0,1226,2025-05-02
+LD0152,C0152,2025-03-24,Koshi,Biratnagar,Online,Google Ads,Basic,Rep 2,Yes,4,15000,Lost,No immediate need,0,934,2025-04-22
+LD0153,C0153,2025-10-22,Bagmati,Chitwan,Offline,Walk-in,Standard,Rep 5,No,0,38500,Lost,Product mismatch,0,1213,2025-11-14
+LD0154,C0154,2025-06-09,Bagmati,Chitwan,Online,Facebook,Standard,Rep 1,No,0,38500,Lost,No immediate need,0,1759,2025-06-24
+LD0155,C0155,2025-08-07,Gandaki,Pokhara,Online,Website,Basic,Rep 5,Yes,5,15000,Lost,Price too high,0,1533,2025-09-01
+LD0156,C0156,2025-11-09,Lumbini,Butwal,Online,Website,Standard,Rep 6,No,0,31500,Lost,Budget unavailable,0,1694,2025-11-20
+LD0157,C0157,2025-01-17,Bagmati,Chitwan,Online,Website,Standard,Rep 1,Yes,4,38500,Won,,38500,824,2025-02-04
+LD0158,C0158,2025-09-25,Bagmati,Kathmandu,Offline,Walk-in,Premium,Rep 2,Yes,2,77000,Lost,Price too high,0,1440,2025-10-07
+LD0159,C0159,2025-03-05,Koshi,Biratnagar,Offline,Field Visit,Standard,Rep 2,Yes,4,38500,Won,,36575,1401,2025-03-20
+LD0160,C0160,2025-01-26,Bagmati,Kathmandu,Online,Instagram,Standard,Rep 5,Yes,2,31500,Lost,No immediate need,0,959,2025-02-19
+LD0161,C0161,2025-05-06,Bagmati,Kathmandu,Online,Facebook,Standard,Rep 1,Yes,2,31500,Lost,Competitor chosen,0,496,2025-05-17
+LD0162,C0162,2025-10-06,Bagmati,Chitwan,Online,Instagram,Basic,Rep 6,No,1,15000,Lost,Product mismatch,0,1235,2025-10-21
+LD0163,C0163,2025-05-11,Gandaki,Pokhara,Offline,Event,Standard,Rep 3,Yes,3,38500,Won,,36575,1831,2025-05-29
+LD0164,C0164,2025-12-28,Bagmati,Chitwan,Online,Google Ads,Premium,Rep 1,Yes,1,70000,Lost,Other,0,1609,2026-01-18
+LD0165,C0165,2025-08-10,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 2,No,1,16500,Lost,Competitor chosen,0,623,2025-08-21
+LD0166,C0166,2025-01-22,Bagmati,Kathmandu,Online,Website,Standard,Rep 6,No,2,38500,Lost,Price too high,0,1517,2025-01-29
+LD0167,C0167,2025-10-25,Koshi,Biratnagar,Online,Instagram,Standard,Rep 3,Yes,5,38500,Lost,No immediate need,0,1779,2025-11-03
+LD0168,C0168,2025-09-27,Bagmati,Kathmandu,Offline,Field Visit,Basic,Rep 6,Yes,5,16500,Won,,15675,1599,2025-10-15
+LD0169,C0169,2025-10-08,Bagmati,Kathmandu,Online,Google Ads,Premium,Rep 4,Yes,1,70000,Lost,Price too high,0,593,2025-10-14
+LD0170,C0170,2025-09-09,Bagmati,Chitwan,Offline,Referral,Standard,Rep 2,No,0,38500,Lost,Product mismatch,0,957,2025-09-22
+LD0171,C0171,2025-02-17,Lumbini,Butwal,Offline,Event,Standard,Rep 4,Yes,2,31500,Lost,Poor follow-up,0,2796,2025-02-24
+LD0172,C0172,2025-02-19,Bagmati,Kathmandu,Online,Google Ads,Basic,Rep 3,No,1,13500,Lost,Poor follow-up,0,1248,2025-03-04
+LD0173,C0173,2025-02-28,Bagmati,Kathmandu,Online,Google Ads,Standard,Rep 4,No,0,35000,Lost,Poor follow-up,0,641,2025-03-03
+LD0174,C0174,2025-10-05,Koshi,Biratnagar,Online,Facebook,Standard,Rep 6,Yes,1,35000,Lost,No immediate need,0,385,2025-10-29
+LD0175,C0175,2025-08-15,Gandaki,Pokhara,Offline,Walk-in,Standard,Rep 4,Yes,2,38500,Won,,36575,2279,2025-08-25
+LD0176,C0176,2025-10-19,Gandaki,Pokhara,Online,Google Ads,Premium,Rep 3,No,0,77000,Lost,No immediate need,0,582,2025-11-12
+LD0177,C0177,2025-12-26,Koshi,Biratnagar,Offline,Event,Premium,Rep 3,Yes,2,63000,Lost,Price too high,0,2114,2026-01-15
+LD0178,C0178,2025-08-11,Koshi,Biratnagar,Online,Website,Basic,Rep 2,No,2,16500,Lost,Poor follow-up,0,805,2025-08-18
+LD0179,C0179,2025-03-22,Gandaki,Pokhara,Offline,Field Visit,Basic,Rep 3,Yes,2,15000,Open,,0,2039,
+LD0180,C0180,2025-12-11,Koshi,Biratnagar,Online,Instagram,Basic,Rep 6,Yes,2,15000,Lost,Budget unavailable,0,1402,2026-01-03
+LD0181,C0181,2025-10-18,Bagmati,Kathmandu,Online,Instagram,Basic,Rep 6,Yes,2,16500,Lost,Budget unavailable,0,1415,2025-10-30
+LD0182,C0182,2025-03-15,Bagmati,Chitwan,Online,Website,Standard,Rep 1,No,2,31500,Lost,No immediate need,0,492,2025-04-09
+LD0183,C0183,2025-10-30,Koshi,Biratnagar,Offline,Field Visit,Basic,Rep 1,Yes,1,16500,Won,,14850,1636,2025-11-05
+LD0184,C0184,2025-09-26,Koshi,Biratnagar,Online,Facebook,Premium,Rep 3,No,1,63000,Lost,Product mismatch,0,1257,2025-10-06
+LD0185,C0185,2025-06-20,Lumbini,Butwal,Online,Website,Basic,Rep 6,Yes,3,13500,Lost,Competitor chosen,0,1499,2025-07-14
+LD0186,C0186,2025-11-18,Bagmati,Chitwan,Offline,Field Visit,Basic,Rep 6,Yes,4,16500,Won,,16500,2231,2025-12-02
+LD0187,C0187,2025-04-14,Bagmati,Chitwan,Online,Facebook,Standard,Rep 4,No,1,31500,Lost,Price too high,0,1340,2025-04-24
+LD0188,C0188,2025-05-30,Lumbini,Butwal,Online,Website,Standard,Rep 5,Yes,5,31500,Lost,Competitor chosen,0,1568,2025-06-06
+LD0189,C0189,2025-01-31,Gandaki,Pokhara,Offline,Event,Standard,Rep 6,No,1,35000,Lost,No immediate need,0,2124,2025-02-20
+LD0190,C0190,2025-12-03,Bagmati,Kathmandu,Online,Website,Standard,Rep 2,Yes,3,35000,Lost,Price too high,0,938,2025-12-18
+LD0191,C0191,2025-07-16,Bagmati,Kathmandu,Online,Website,Standard,Rep 3,Yes,4,35000,Lost,Product mismatch,0,551,2025-08-15
+LD0192,C0192,2025-10-05,Bagmati,Chitwan,Offline,Field Visit,Standard,Rep 6,Yes,2,31500,Lost,Poor follow-up,0,1591,2025-11-02
+LD0193,C0193,2025-08-22,Bagmati,Kathmandu,Online,Instagram,Basic,Rep 5,No,1,13500,Lost,No immediate need,0,1258,2025-09-02
+LD0194,C0194,2025-10-31,Koshi,Biratnagar,Online,Google Ads,Standard,Rep 5,Yes,5,38500,Lost,Product mismatch,0,1172,2025-11-14
+LD0195,C0195,2025-03-05,Bagmati,Kathmandu,Online,Website,Standard,Rep 3,No,1,35000,Lost,Budget unavailable,0,800,2025-03-30
+LD0196,C0196,2025-06-12,Bagmati,Kathmandu,Online,Instagram,Premium,Rep 6,Yes,1,77000,Open,,0,1439,
+LD0197,C0197,2025-01-24,Bagmati,Kathmandu,Offline,Referral,Basic,Rep 1,Yes,5,16500,Won,,14850,2667,2025-02-11
+LD0198,C0198,2025-01-27,Gandaki,Pokhara,Online,Facebook,Standard,Rep 4,No,1,35000,Open,,0,1639,
+LD0199,C0199,2025-03-16,Koshi,Biratnagar,Online,Facebook,Basic,Rep 3,No,0,16500,Lost,Product mismatch,0,1606,2025-04-07
+LD0200,C0200,2025-09-25,Bagmati,Chitwan,Online,Google Ads,Basic,Rep 3,Yes,1,15000,Open,,0,788,
