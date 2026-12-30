@@ -3,9 +3,6 @@
 
 An end-to-end sales analytics project using Python, SQL, Excel and Power BI.
 
-## Dashboard Preview
-
-![Sales Intelligence Dashboard](screenshot/dashboard_overview.png)
 
 An end-to-end sales analytics project focused on analyzing sales performance, customer conversion, revenue generation, and sales representative effectiveness.
 
